@@ -23,5 +23,5 @@ It only adds general utilities, development tools, productivity packages, and Do
 Clone the repository:
 
 ```bash
-git clone https://github.com/unkownbrian008/kali-post-install
+git clone https://github.com/unkownbrian008/kali-post-install.git
 cd kali-post-install
